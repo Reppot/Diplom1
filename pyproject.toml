@@ -1,0 +1,48 @@
+[build-system]
+requires = ["briefcase"]
+
+[tool.briefcase]
+project_name = "LandGo"
+bundle = "ru.dstu"
+version = "0.1.0"
+url = "https://github.com/landgo"
+license = "MIT"
+author = "DSTU"
+author_email = "student@dstu.edu.ru"
+
+[tool.briefcase.app.landgo]
+formal_name = "LandGo"
+description = "Приложение для изучения языков малых народов"
+long_description = """Учебное мобильное приложение для изучения корякского
+языка. Включает алфавит, словарь, тесты и статистику прогресса."""
+sources = ["src/landgo"]
+
+# Базовые зависимости кроссплатформенного ядра приложения
+requires = [
+    "toga-core~=0.4.0",
+]
+
+[tool.briefcase.app.landgo.macOS]
+requires = [
+    "toga-cocoa~=0.4.0",
+]
+
+[tool.briefcase.app.landgo.windows]
+requires = [
+    "toga-winforms~=0.4.0",
+]
+
+[tool.briefcase.app.landgo.linux]
+requires = [
+    "toga-gtk~=0.4.0",
+]
+
+[tool.briefcase.app.landgo.android]
+requires = [
+    "toga-android~=0.4.0",
+]
+
+[tool.briefcase.app.landgo.iOS]
+requires = [
+    "toga-iOS~=0.4.0",
+]

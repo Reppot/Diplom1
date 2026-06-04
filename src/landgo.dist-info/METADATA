@@ -1,0 +1,11 @@
+Metadata-Version: 2.1
+Briefcase-Version: 0.4.1
+Name: landgo
+Formal-Name: LandGo
+App-ID: ru.dstu.landgo
+Version: 0.1.0
+Home-page: https://github.com/landgo
+Download-URL: https://github.com/landgo
+Author: DSTU
+Author-email: student@dstu.edu.ru
+Summary: Приложение для изучения языков малых народов
